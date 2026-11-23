@@ -9,9 +9,7 @@ I mainly work in **Python** and **C++**.
 | Project | What it is | Stack |
 |---|---|---|
 | [**phasetype**](https://github.com/simonsavine/phasetype) | My BSc thesis. Deep-set neural estimators for phase-type (time-to-event) distributions, benchmarked against expectation-maximization and stronger in regimes where maximum likelihood is analytically intractable. [Read the thesis (PDF)](https://github.com/simonsavine/phasetype/blob/main/thesis.pdf) | Python, TensorFlow, NumPy, SciPy |
-| [**RPS-Project**](https://github.com/simonsavine/RPS-Project) | Rock, Paper, Scissors in pygame, with my own hands as the sprites. | Python, pygame |
 | [**Text-Based-Adventure-Game**](https://github.com/simonsavine/Text-Based-Adventure-Game) | Battle goblins, trolls, and dragons at random in the terminal. Built around classes and inheritance. | C++ |
-| [**ASCII-Art**](https://github.com/simonsavine/ASCII-Art) | Turns any uploaded JPG or PNG into ASCII art. | Python, Jupyter |
 
 ## Tech
 
